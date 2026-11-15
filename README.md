@@ -5,8 +5,8 @@ from source, with Pleb's features built in rather than bolted on.
 
 ### [Download Plebbium for Windows](https://updates.plebbian.com/download/Plebbium-Setup.exe)
 
-Free · Windows 10 and 11, 64-bit · about 170 MB ·
-[every feature, shown](https://plebbian.com/plebbium.html) ·
+Free · Windows 10 and 11, 64-bit · about 180 MB ·
+[every feature, shown](https://trainer-han.github.io/plebbium-updates/features/) ·
 [all downloads](https://github.com/Trainer-Han/plebbium-updates/releases/tag/download)
 
 This is where every computer gets Plebbium, a second one of your own
