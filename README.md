@@ -72,3 +72,19 @@ what installed browsers download, as release files:
 
 Browsers reach them through `https://updates.plebbian.com/<release>/<file>`,
 which forwards here.
+
+<!-- plebbium-stats -->
+## Plebbium in use
+
+| | Last 7 days | Last 30 days |
+|---|---|---|
+| **Plebbiums in use** | 1 | 1 |
+| Stable | 0 | 1 |
+| Beta | 1 | 1 |
+| **Installer downloads** | 10 | 10 |
+
+Estimates, counted from the update checks every Plebbium already makes (one small file, as it starts and
+once a day); nothing else is collected and no address is kept. Plebbiums sharing one internet connection
+count once, and Cloudflare's free analytics counts a sample of the checks, so small numbers can be off.
+Updated 14 Dec 2026.
+<!-- /plebbium-stats -->
