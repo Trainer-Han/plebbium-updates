@@ -79,7 +79,7 @@ which forwards here.
 | | Last 7 days | Last 30 days |
 |---|---|---|
 | **Plebbiums in use** | 1 | 1 |
-| Stable | 0 | 1 |
+| Stable | 1 | 1 |
 | Beta | 1 | 1 |
 | **Installer downloads** | 10 | 10 |
 
