@@ -41,7 +41,7 @@
   /* The two labelled insets under the page. */
   .insets { position: absolute; left: 0; right: 0; bottom: 0; height: 156px; padding: 10px 12px; display: flex; gap: 10px; background: #14111c; color: #e6e3ef; border-top: 1px solid rgba(182,176,198,.2); }
   .inset { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
-  .inset .cap { font-size: 11.5px; font-weight: 600; color: #c4b5fd; }
+  .inset .cap { font-size: 11.5px; font-weight: 600; color: #c4b5fd; white-space: nowrap; }
   .card { flex: 1; padding: 10px; border-radius: 10px; background: #262230; border: 1px solid rgba(182,176,198,.2); display: flex; flex-direction: column; }
   .card .top { display: flex; gap: 9px; align-items: flex-start; }
   .card .top svg { flex: none; }
@@ -50,16 +50,18 @@
   .panel { width: 250px; flex: none; background: #1d1a27; border-left: 1px solid rgba(182,176,198,.16); padding: 12px; display: flex; flex-direction: column; gap: 8px; }
   .panel h4 { margin: 0; font-size: 14px; color: #f3f0fa; display: flex; align-items: center; gap: 6px; }
   .search { height: 28px; flex: none; border-radius: 8px; background: #2b2738; color: #a8a2ba; display: flex; align-items: center; padding: 0 10px; }
-  .item { padding: 8px; border-radius: 9px; background: #262230; }
+  .item { padding: 7px 8px; border-radius: 9px; background: #262230; }
   .item .t { display: flex; align-items: center; gap: 8px; font-weight: 600; }
   .dots { margin-top: 5px; display: flex; align-items: center; gap: 6px; color: #a8a2ba; }
   .dots .d { letter-spacing: .12em; }
   .links { margin-left: auto; display: flex; gap: 10px; font-size: 11.5px; color: #c4b5fd; font-weight: 600; }
   .item.leak { background: rgba(251,191,36,.1); border: 1px solid rgba(251,191,36,.45); }
   .warn { margin-left: auto; padding: 1px 8px; border-radius: 999px; background: rgba(251,191,36,.2); color: #fde68a; font-size: 11px; font-weight: 700; }
-  .why { margin: 7px 0 8px; font-size: 11.5px; line-height: 1.35; color: #f3e6c0; }
+  .why { margin: 6px 0 7px; font-size: 11.5px; line-height: 1.35; color: #f3e6c0; }
   .import { height: 32px; flex: none; border-radius: 9px; border: 1px dashed rgba(196,181,253,.55); color: #ddd6fe; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 7px; font-size: 12px; }
-  .note { margin-top: auto; padding: 9px 10px; border-radius: 9px; background: rgba(139,92,246,.14); border: 1px solid rgba(139,92,246,.35); color: #ddd6fe; font-size: 11.5px; line-height: 1.4; }
+  .note { margin-top: auto; padding: 9px 10px; border-radius: 9px; background: rgba(139,92,246,.22); border: 1px solid rgba(167,139,250,.7); color: #e9e4ff; font-size: 11.5px; line-height: 1.4; }
+  .note b { display: flex; align-items: center; gap: 6px; margin-bottom: 2px; font-size: 13px; color: #fff; }
+  .quietline { font-size: 11px; line-height: 1.35; color: #a8a2ba; }
   .icons { width: 40px; flex: none; background: #262230; display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 12px; }
   .ic { width: 24px; height: 24px; border-radius: 7px; background: #3e384c; }
   .ic.on { background: #8b5cf6; display: grid; place-items: center; }
@@ -76,7 +78,7 @@
     <div class="logo"></div>
     <div style="flex: 1; min-width: 0">
       <div class="kicker">Plebbium suggestion #4 · Feature</div>
-      <h1>Passwords kept on your PC, filled in with one click</h1>
+      <h1>Passwords kept on your PC, unlocked by Windows Hello</h1>
     </div>
     <span class="chip">Automatic sketch · not a promise</span>
   </div>
@@ -101,7 +103,7 @@
           <div class="fill">
             <div class="row hi">
               <span class="av">S</span>
-              <div><div><b>Sam</b></div><div class="sub">Saved for a mail site</div></div>
+              <div><div><b>Sam</b></div><div class="sub">Asks Windows Hello first</div></div>
               <span class="btn" style="margin-left: auto">Fill</span>
             </div>
             <div class="sep"></div>
@@ -109,11 +111,11 @@
           </div>
           <div class="insets">
             <div class="inset">
-              <div class="cap">When you press Show or Copy</div>
+              <div class="cap">Every time you press Fill, Show or Copy</div>
               <div class="card">
                 <div class="top">
-                  <svg width="26" height="26" viewBox="0 0 26 26"><path d="M2 8V4a2 2 0 0 1 2-2h4M18 2h4a2 2 0 0 1 2 2v4M24 18v4a2 2 0 0 1-2 2h-4M8 24H4a2 2 0 0 1-2-2v-4" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"></path><circle cx="9.5" cy="10.5" r="1.4" fill="#ddd6fe"></circle><circle cx="16.5" cy="10.5" r="1.4" fill="#ddd6fe"></circle><path d="M8.5 15.5c2.4 2.6 6.600 2.6 9 0" fill="none" stroke="#ddd6fe" stroke-width="1.8" stroke-linecap="round"></path></svg>
-                  <div><b>Windows Hello</b><div class="sub">Use your face, fingerprint or PIN to see it.</div></div>
+                  <svg width="26" height="26" viewBox="0 0 26 26"><path d="M2 8V4a2 2 0 0 1 2-2h4M18 2h4a2 2 0 0 1 2 2v4M24 18v4a2 2 0 0 1-2 2h-4M8 24H4a2 2 0 0 1-2-2v-4" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"></path><circle cx="9.5" cy="10.5" r="1.4" fill="#ddd6fe"></circle><circle cx="16.5" cy="10.5" r="1.4" fill="#ddd6fe"></circle><path d="M8.5 15.5c2.4 2.6 6.6 2.6 9 0" fill="none" stroke="#ddd6fe" stroke-width="1.8" stroke-linecap="round"></path></svg>
+                  <div><b>Windows Hello</b><div class="sub">Use your face, fingerprint or PIN to fill it in.</div></div>
                 </div>
                 <div class="acts"><span class="btn">Use PIN</span><span class="btn quiet">Cancel</span></div>
               </div>
@@ -122,7 +124,7 @@
               <div class="cap">When you import</div>
               <div class="card">
                 <div class="top">
-                  <svg width="26" height="26" viewBox="0 0 26 26"><path d="M6 2h9l6 6v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#a78bfa" stroke-width="2"></path><path d="M12.500 9v8M9 14l3.500 3.500L16 14" fill="none" stroke="#ddd6fe" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  <svg width="26" height="26" viewBox="0 0 26 26"><path d="M6 2h9l6 6v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" fill="none" stroke="#a78bfa" stroke-width="2"></path><path d="M12.5 9v8M9 14l3.5 3.5L16 14" fill="none" stroke="#ddd6fe" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
                   <div><b>Your exported file</b><div class="sub">Anyone can read this file. Delete it afterwards?</div></div>
                 </div>
                 <div class="acts"><span class="btn">Import and delete</span><span class="btn quiet">Keep it</span></div>
@@ -137,9 +139,9 @@
           </h4>
           <div class="search">Search sites</div>
           <div class="item leak">
-            <div class="t"><span class="fav" style="background: #ea580c"></span>a forum<span class="warn">In a leak</span></div>
+            <div class="t"><span class="fav" style="background: #ea580c"></span>a forum<span class="warn">In a known leak</span></div>
             <div class="dots"><span class="sub">Sam</span><span class="d">••••••</span><span class="links"><span>Show</span><span>Copy</span></span></div>
-            <div class="why">This password is in a known leak. Change it here and anywhere else you use it.</div>
+            <div class="why">Change it here and anywhere else you use it.</div>
             <span class="btn" style="display: inline-block">Change it</span>
           </div>
           <div class="item">
@@ -151,10 +153,14 @@
             <div class="dots"><span class="sub">Sam</span><span class="d">••••••</span><span class="links"><span>Show</span><span>Copy</span></span></div>
           </div>
           <div class="import">
-            <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1.500v7M4 6l3 3 3-3M1.500 10.500v2h11v-2" fill="none" stroke="#c4b5fd" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1.5v7M4 6l3 3 3-3M1.5 10.5v2h11v-2" fill="none" stroke="#c4b5fd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
             Import from another manager
           </div>
-          <div class="note">Kept on this PC only, locked. There is no copy anywhere else. This panel hides while Plebbium shares a tab or the screen.</div>
+          <div class="note">
+            <b><svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="none" stroke="#fff" stroke-width="1.5"></circle><path d="M7 3.6v4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"></path><circle cx="7" cy="10.2" r=".95" fill="#fff"></circle></svg>There is no backup</b>
+            Kept on this PC only. If it breaks or is lost, these passwords are gone.
+          </div>
+          <div class="quietline">Locked, and hidden while Plebbium shares a tab or the screen.</div>
         </div>
         <div class="icons">
           <span class="ic"></span><span class="ic"></span><span class="ic"></span>
@@ -166,8 +172,8 @@
     <div class="side">
       <h2>What it would do</h2>
       <div class="pt"><b>1</b><span>On a sign-in page, a small card offers the sign-in you saved there. For a new account, it offers a strong password and saves it.</span></div>
-      <div class="pt"><b>2</b><span>Passwords stay on this PC, locked. You can bring them in from another password manager.</span></div>
-      <div class="pt"><b>3</b><span>Showing or copying a password asks Windows Hello every time: your face, fingerprint or PIN.</span></div>
+      <div class="pt"><b>2</b><span>Filling, showing or copying a password asks Windows Hello every time. Without Windows Hello, it asks for your Windows password.</span></div>
+      <div class="pt"><b>3</b><span>Passwords stay on this PC, locked. There is no backup, and the panel says so. You can bring them in from another password manager.</span></div>
       <div class="pt"><b>4</b><span>A password found in a known leak gets a warning. To check, only a short, partial fingerprint of it is sent, never the password.</span></div>
       <div style="flex: 1"></div>
       <div class="foot">Drawn from the suggestion's words and Plebbium's public look only. Pleb decides what gets built.</div>
