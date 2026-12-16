@@ -81,10 +81,10 @@ which forwards here.
 | **Plebbiums in use** | 1 | 1 |
 | Stable | 1 | 1 |
 | Beta | 1 | 1 |
-| **Installer downloads** | 10 | 10 |
+| **Installer downloads** | 0 | 10 |
 
 Estimates, counted from the update checks every Plebbium already makes (one small file, as it starts and
 once a day); nothing else is collected and no address is kept. Plebbiums sharing one internet connection
 count once, and Cloudflare's free analytics counts a sample of the checks, so small numbers can be off.
-Updated 14 Dec 2026.
+Updated 16 Dec 2026.
 <!-- /plebbium-stats -->
