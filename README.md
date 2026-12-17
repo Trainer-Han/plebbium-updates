@@ -76,17 +76,7 @@ which forwards here.
 <!-- plebbium-stats -->
 ## Plebbium in use
 
-| | Yesterday | Last 7 days | Last 30 days |
-|---|---|---|---|
-| **Plebbiums in use** | 2 | 2 | 2 |
-| &nbsp;&nbsp;&nbsp;&nbsp;on Stable | 2 | 2 | 2 |
-| &nbsp;&nbsp;&nbsp;&nbsp;on Beta | 0 | 0 | 0 |
-| &nbsp;&nbsp;&nbsp;&nbsp;on the newest version | 0 | 0 | 0 |
-| **New Plebbiums** | 0 | 0 | 0 |
-| **Installer downloads** | 0 | 0 | 0 |
-
-Exact counts. Once a day each Plebbium says it's in use: its channel, its version, and how many days since it
-last said so. No ID, and no address is kept (Plebbium settings › Updates › Count this Plebbium turns it off).
-Two Plebbium profiles on one PC count as two. Plebbiums older than pleb_core 0.17.0 aren't counted yet.
-Plebbiums are counted since 16 Dec 2026; downloads since 17 Dec 2026. Days are UTC; updated 17 Dec 2026.
+Counting started on 17 Dec 2026, exactly and without an ID: once a day each Plebbium (pleb_core 0.17.0
+and newer) says it's in use - its channel, its version, and how many days since it last said so. No address
+is kept. The first numbers come on 18 Dec 2026, for the first whole day.
 <!-- /plebbium-stats -->
