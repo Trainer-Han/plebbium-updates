@@ -76,15 +76,17 @@ which forwards here.
 <!-- plebbium-stats -->
 ## Plebbium in use
 
-| | Last 7 days | Last 30 days |
-|---|---|---|
-| **Plebbiums in use** | 1 | 1 |
-| Stable | 1 | 1 |
-| Beta | 1 | 1 |
-| **Installer downloads** | 0 | 10 |
+| | Yesterday | Last 7 days | Last 30 days |
+|---|---|---|---|
+| **Plebbiums in use** | 2 | 2 | 2 |
+| &nbsp;&nbsp;&nbsp;&nbsp;on Stable | 2 | 2 | 2 |
+| &nbsp;&nbsp;&nbsp;&nbsp;on Beta | 0 | 0 | 0 |
+| &nbsp;&nbsp;&nbsp;&nbsp;on the newest version | 0 | 0 | 0 |
+| **New Plebbiums** | 0 | 0 | 0 |
+| **Installer downloads** | 0 | 0 | 0 |
 
-Estimates, counted from the update checks every Plebbium already makes (one small file, as it starts and
-once a day); nothing else is collected and no address is kept. Plebbiums sharing one internet connection
-count once, and Cloudflare's free analytics counts a sample of the checks, so small numbers can be off.
-Updated 16 Dec 2026.
+Exact counts. Once a day each Plebbium says it's in use: its channel, its version, and how many days since it
+last said so. No ID, and no address is kept (Plebbium settings › Updates › Count this Plebbium turns it off).
+Two Plebbium profiles on one PC count as two. Plebbiums older than pleb_core 0.17.0 aren't counted yet.
+Plebbiums are counted since 16 Dec 2026; downloads since 17 Dec 2026. Days are UTC; updated 17 Dec 2026.
 <!-- /plebbium-stats -->
