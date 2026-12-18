@@ -79,5 +79,5 @@ which forwards here.
 Counting started on 17 Dec 2026, exactly and without an ID: once a day each Plebbium (pleb_core
 0.17.0 and newer) says it's in use - its channel, its version, and how many days since it last said so. No
 address is kept. The first numbers come the morning after the first Plebbiums with 0.17.0 report.
-Updated 17 Dec 2026.
+Updated 18 Dec 2026.
 <!-- /plebbium-stats -->
